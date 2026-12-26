@@ -1,0 +1,73 @@
+#canvas {
+    display: block;
+    margin-inline: auto;
+    margin-top: auto;
+    margin-bottom: auto;
+}
+
+.fs {
+    padding: 6px;
+    background-color: aliceblue;
+    border-radius: 6px;
+    position: fixed;
+}
+
+#file {
+    bottom: 50px;
+    left: 50px;
+}
+
+#qqss {
+    bottom: 50px;
+    left: 320px;
+}
+
+#audio {
+    position: fixed;
+    bottom: 50px;
+    right: 50px;
+}
+
+body {
+    background-color: black;
+}
+
+#value {
+    color: white;
+}
+
+#threshold-controls {
+    position: fixed;
+    bottom: 120px;
+    left: 1175px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+#threshold {
+    accent-color: white;
+}
+
+#nowplaying {
+    position: fixed;
+    bottom: 50px;
+    right: 370px;
+    width: 400px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+#queueT {
+    padding: 3px;
+    border-radius: 3px;
+    background-color: white;
+    position: fixed;
+    left: 50px;
+    top: 50px;
+    width: 300px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
